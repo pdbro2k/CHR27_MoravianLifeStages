@@ -1,0 +1,4 @@
+**/__pycache
+models/*
+!models/.gitkeep
+
